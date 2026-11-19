@@ -12,8 +12,8 @@ API REST em .NET que ajuda **pequenos produtores rurais** a descobrir crédito, 
 | 564857 | Aguinel Bento | 2TDSA |
 | 563485 | Felipe Garcia | 2TDSA |
 | 562086 | Henrique Gonçalves | 2TDSA |
-| 562228 | Leonardo Saavedra | 2TDSA |
-| 565376 | Vitor Mendes | 2TDSA |
+| 562229 | Leonardo Saavedra | 2TDSA |
+| 565376 | Vitor Mendes | 2TDSR |
 
 ## O problema e a solução
 
